@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "entrypoint": "main.py",
+  "scenarios": [
+    {
+      "name": "approve-and-receive",
+      "requests": [
+        {
+          "ticket": "RET-2",
+          "op": "register",
+          "issue": "broken seal"
+        },
+        {
+          "ticket": "RET-2",
+          "op": "receive",
+          "role": "warehouse"
+        },
+        {
+          "ticket": "RET-2",
+          "op": "submit",
+          "role": "support"
+        },
+        {
+          "ticket": "RET-2",
+          "op": "approve",
+          "role": "support"
+        },
+        {
+          "ticket": "RET-2",
+          "op": "get"
+        },
+        {
+          "ticket": "RET-2",
+          "op": "approve",
+          "role": "supervisor"
+        },
+        {
+          "ticket": "RET-2",
+          "op": "receive",
+          "role": "warehouse"
+        },
+        {
+          "ticket": "RET-2",
+          "op": "get"
+        }
+      ],
+      "expected": [
+        {
+          "ticket": "RET-2",
+          "issue": "broken seal",
+          "status": "registered"
+        },
+        {
+          "error": "invalid_state"
+        },
+        {
+          "ticket": "RET-2",
+          "issue": "broken seal",
+          "status": "pending"
+        },
+        {
+          "error": "forbidden"
+        },
+        {
+          "ticket": "RET-2",
+          "issue": "broken seal",
+          "status": "pending"
+        },
+        {
+          "ticket": "RET-2",
+          "issue": "broken seal",
+          "status": "approved"
+        },
+        {
+          "ticket": "RET-2",
+          "issue": "broken seal",
+          "status": "received"
+        },
+        {
+          "ticket": "RET-2",
+          "issue": "broken seal",
+          "status": "received"
+        }
+      ]
+    },
+    {
+      "name": "rejection-is-terminal",
+      "requests": [
+        {
+          "ticket": "RET-3",
+          "op": "register",
+          "issue": "broken seal"
+        },
+        {
+          "ticket": "RET-3",
+          "op": "submit",
+          "role": "support"
+        },
+        {
+          "ticket": "RET-3",
+          "op": "reject",
+          "role": "supervisor"
+        },
+        {
+          "ticket": "RET-3",
+          "op": "receive",
+          "role": "warehouse"
+        },
+        {
+          "ticket": "RET-3",
+          "op": "approve",
+          "role": "supervisor"
+        },
+        {
+          "ticket": "RET-3",
+          "op": "get"
+        }
+      ],
+      "expected": [
+        {
+          "ticket": "RET-3",
+          "issue": "broken seal",
+          "status": "registered"
+        },
+        {
+          "ticket": "RET-3",
+          "issue": "broken seal",
+          "status": "pending"
+        },
+        {
+          "ticket": "RET-3",
+          "issue": "broken seal",
+          "status": "rejected"
+        },
+        {
+          "error": "invalid_state"
+        },
+        {
+          "error": "invalid_state"
+        },
+        {
+          "ticket": "RET-3",
+          "issue": "broken seal",
+          "status": "rejected"
+        }
+      ]
+    }
+  ]
+}

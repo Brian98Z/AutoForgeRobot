@@ -1,0 +1,44 @@
+{
+  "case": "mesh",
+  "summary": "2 generation rounds \u00b7 2 model calls \u00b7 5,020 tokens",
+  "columns": [
+    "stage",
+    "observation",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "total_tokens"
+  ],
+  "rows": [
+    [
+      "Before generation",
+      "No generated artifact evaluated in this run.",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Generation 1",
+      "0/2 checks passed. Incorrect face winding.",
+      1,
+      232,
+      1568,
+      1800
+    ],
+    [
+      "Generation 2",
+      "2/2 checks passed.",
+      1,
+      1923,
+      1297,
+      3220
+    ]
+  ],
+  "sources": [
+    {
+      "source": "bootstrap-runs/multiscene-code-v1/wedge-diagnostic/report.json",
+      "sha256": "565a09ae5b526beea08d2a07d050b2dfc54315dc225155c88df57d212aebb224"
+    }
+  ]
+}

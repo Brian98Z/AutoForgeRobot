@@ -1,0 +1,36 @@
+{
+  "case": "brand",
+  "summary": "1 generation round \u00b7 1 model call \u00b7 427 tokens",
+  "columns": [
+    "stage",
+    "observation",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "total_tokens"
+  ],
+  "rows": [
+    [
+      "Before generation",
+      "No generated artifact evaluated in this run.",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Generation 1",
+      "2/2 checks passed.",
+      1,
+      232,
+      195,
+      427
+    ]
+  ],
+  "sources": [
+    {
+      "source": "bootstrap-runs/multiscene-code-v1/logo/report.json",
+      "sha256": "e0862c7b1ff709bf959b21a9aea838150aaf627026c22323fb61558bfead6caa"
+    }
+  ]
+}

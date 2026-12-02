@@ -1,0 +1,15 @@
+{
+  "scope": "Real model and exact-image container pause, unknown refusal, explicit operator reconciliation, resumed repair and independent acceptance.",
+  "states": {
+    "paused": "PAUSED",
+    "blocked": "BLOCKED",
+    "reconciliation": "RECONCILED",
+    "finished": "SUCCEEDED"
+  },
+  "blocked_reason": "unknown_tool_side_effect",
+  "status": "PASS",
+  "limitations": [
+    "Explicit reconciliation limited to built-in disposable network-none JSONL validation, never arbitrary side effects.",
+    "Public delay fixture is not the inventory business target."
+  ]
+}

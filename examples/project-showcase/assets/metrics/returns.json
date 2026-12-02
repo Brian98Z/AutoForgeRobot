@@ -1,0 +1,36 @@
+{
+  "case": "returns",
+  "summary": "1 patch round \u00b7 1 call \u00b7 733 tokens",
+  "columns": [
+    "stage",
+    "observation",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "total_tokens"
+  ],
+  "rows": [
+    [
+      "Original",
+      "Legacy checks pass; approval workflow fails.",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Patch 1",
+      "Legacy and workflow contracts both pass.",
+      1,
+      415,
+      318,
+      733
+    ]
+  ],
+  "sources": [
+    {
+      "source": "bootstrap-runs/returns-upgrade-v1/report.json",
+      "sha256": "33109ad9a78c37f669591811f076a0dd693f82fa6c59b52386f5578e7469b7f3"
+    }
+  ]
+}

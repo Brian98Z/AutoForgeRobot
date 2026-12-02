@@ -1,0 +1,44 @@
+{
+  "case": "recovery",
+  "summary": "1 pause/resume sequence \u00b7 7 cumulative model calls \u00b7 10,463 server tokens",
+  "columns": [
+    "stage",
+    "observation",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "total_tokens"
+  ],
+  "rows": [
+    [
+      "Pause",
+      "Validation interrupted; 4 cumulative tool calls.",
+      4,
+      "N/R",
+      "N/R",
+      "N/R"
+    ],
+    [
+      "Blocked retry",
+      "No additional calls before operator reconciliation.",
+      4,
+      "N/R",
+      "N/R",
+      "N/R"
+    ],
+    [
+      "Completed",
+      "7 cumulative tool calls; 20.344 s session elapsed.",
+      7,
+      "N/R",
+      "N/R",
+      10463
+    ]
+  ],
+  "sources": [
+    {
+      "source": "bootstrap-runs/container-recovery-live-80f0332a581343e6867102e402d76688/verification.json",
+      "sha256": "4698b142684545de382fc92017073f9cbef29cf9ce1ab33cb6bd4dad342e0064"
+    }
+  ]
+}

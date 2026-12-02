@@ -1,0 +1,1 @@
+{"goal":"Generate UTF-8 CSV with columns name,value from the input array of objects, preserving order and values, including embedded newlines, commas and quotes. Empty input emits a header only.","examples":[{"input":[{"name":"orange","value":17}],"output":"name,value\norange,17\n"}]}

@@ -1,0 +1,64 @@
+{
+  "case": "training",
+  "summary": "1 LoRA run \u00b7 48 optimizer steps \u00b7 1 teacher call (238 tokens)",
+  "columns": [
+    "stage",
+    "observation",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "total_tokens"
+  ],
+  "rows": [
+    [
+      "Teacher labeling",
+      "16 training labels from qwen35-teacher.",
+      1,
+      186,
+      52,
+      238
+    ],
+    [
+      "Base evaluation",
+      "Acceptance 2/6; regression 1/2.",
+      "Local",
+      "N/R",
+      "N/R",
+      "N/R"
+    ],
+    [
+      "Adapter fit",
+      "CUDA bf16, rank 8, q_proj and v_proj; 48 steps. Saved weight file: 9,189,792 bytes.",
+      "Local",
+      "N/R",
+      "N/R",
+      "N/R"
+    ],
+    [
+      "Reload and evaluate",
+      "Acceptance 6/6; regression 1/2. HOLD.",
+      "Local",
+      "N/R",
+      "N/R",
+      "N/R"
+    ]
+  ],
+  "sources": [
+    {
+      "source": "fixtures/student_routing/spec.json",
+      "sha256": "c214770bd6f15926886dbd4bdb78f261f496151a00741aa0d277a303a61c5663"
+    },
+    {
+      "source": "bootstrap-runs/multiscene-code-v1/student/report.json",
+      "sha256": "b8b247bba3d4808f11f488bab0881a856f04cb027b6796e0690f51a6754b57f6"
+    },
+    {
+      "source": "bootstrap-runs/multiscene-code-v1/teacher/labels.json",
+      "sha256": "f4e26cf54aec82ae230c25302ca3c910f7364b396faf8ea81ce8ebae753f2035"
+    },
+    {
+      "source": "autoforge/student_upgrade.py",
+      "sha256": "e2d7b051d7a7e85604938e7891e93029556744e24071705a22eb1115329509c1"
+    }
+  ]
+}

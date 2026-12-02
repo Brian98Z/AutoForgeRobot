@@ -1,0 +1,72 @@
+{
+  "case": "judge",
+  "summary": "3 repair requests \u00b7 6 end-to-end calls \u00b7 2,806 tokens",
+  "columns": [
+    "stage",
+    "observation",
+    "model_calls",
+    "input_tokens",
+    "output_tokens",
+    "total_tokens"
+  ],
+  "rows": [
+    [
+      "Plan",
+      "Register public task and replay inputs.",
+      1,
+      272,
+      297,
+      569
+    ],
+    [
+      "First checker",
+      "10/14 development controls correct.",
+      1,
+      324,
+      621,
+      945
+    ],
+    [
+      "Repair 1",
+      "Unchanged; retained score 10/14.",
+      1,
+      157,
+      47,
+      204
+    ],
+    [
+      "Repair 2",
+      "Numeric comparison: 12/14.",
+      1,
+      167,
+      48,
+      215
+    ],
+    [
+      "Repair 3",
+      "Transform check: 14/14; held-out 14/14.",
+      1,
+      342,
+      112,
+      454
+    ],
+    [
+      "Delivery",
+      "3/3 samples passed; separately replayed.",
+      1,
+      226,
+      193,
+      419
+    ]
+  ],
+  "sources": [
+    {
+      "source": "bootstrap-runs/shape-judges-v9/logo/report.json",
+      "sha256": "02fa8be6cc0dabbf16cb6ec81d826e246e1cd86a1a7f95fed86929cb238c9ac7"
+    },
+    {
+      "source": "bootstrap-runs/shape-judges-v9/logo/delivery/report.json",
+      "sha256": "1a01b1050c9a7fc6782400cea736e90db886ca84350837ac2a7d10a4cf92e828"
+    }
+  ]
+}

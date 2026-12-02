@@ -1,0 +1,6 @@
+{
+  "labels":{"X":"billing, card charges, invoices, payments or refunds","Y":"delivery, tracking, couriers or missing parcels"},
+  "train":["My card was charged twice","A parcel never arrived","Please refund the payment","Where is the courier?","I need the invoice for April","My tracking link is broken","Change my billing address","The package is at the wrong door","I cannot pay with my card","When will the shipment arrive?","Reverse yesterday's charge","The delivery driver missed me","I need a receipt for my subscription","Find my lost parcel","My bill shows extra fees","Please reschedule the delivery"],
+  "acceptance":[{"text":"I see two charges for one order","label":"X"},{"text":"The invoice total is wrong","label":"X"},{"text":"Can you return the payment to my card?","label":"X"},{"text":"Track the missing package","label":"Y"},{"text":"Has my shipment left the warehouse?","label":"Y"},{"text":"The courier delivered to the wrong building","label":"Y"}],
+  "regression":[{"text":"Please send a copy of my receipt","label":"X"},{"text":"My parcel is late again","label":"Y"}]
+}

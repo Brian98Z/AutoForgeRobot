@@ -147,6 +147,11 @@ def verify(live_model: bool = False, timeout: int = 120) -> dict:
                 if isinstance(parsed, dict):
                     structured = parsed
                     break
+            if structured is None:
+                try:
+                    structured = json.loads(stdout)
+                except (ValueError, TypeError):
+                    pass
             observed = []
             if isinstance(structured, dict):
                 def collect_statuses(value, key=""):
@@ -159,13 +164,15 @@ def verify(live_model: bool = False, timeout: int = 120) -> dict:
                     elif isinstance(value, str):
                         marker = value.upper()
                         key_marker = key.upper()
-                        if marker in {"BLOCKED", "NOT_RUN", "NOT_TESTED", "NOT_EXERCISED", "IMPLEMENTED_NOT_EXERCISED", "UNSUPPORTED"}:
-                            observed.append(marker)
-                        if marker in {"PASS", "FAIL", "HOLD", "REFUSED"} and ("STATUS" in key_marker or key_marker in {"BROWSER", "CONTAINER", "RUNTIME"}):
+                        verdict_key = ("STATUS" in key_marker or key_marker.rsplit("_", 1)[-1] in {"VERDICT", "EXECUTION", "SMOKE"} or key_marker in {"BROWSER", "CONTAINER", "RUNTIME", "DEPLOYMENT_RUNTIME", "CONTAINER_ACCEPTANCE", "HOST_INSTALL"})
+                        informational_key = key_marker in {"NOTE", "NOTES", "LIMITATION", "LIMITATIONS"}
+                        if verdict_key and not informational_key and marker in {"BLOCKED", "NOT_RUN", "NOT_TESTED", "NOT_EXERCISED", "IMPLEMENTED_NOT_EXERCISED", "UNSUPPORTED", "PASS", "FAIL", "HOLD", "REFUSED"}:
                             observed.append(marker)
                 collect_statuses(structured)
                 if structured.get("blockers"): observed.append("BLOCKED")
             reported = {str(value).upper() for value in observed if value is not None}
+            if reported & {"NOT_EXERCISED", "UNSUPPORTED"}:
+                reported.add("BLOCKED")
             if returncode != 0:
                 status = "BLOCKED" if reported & {"BLOCKED", "NOT_RUN", "IMPLEMENTED_NOT_EXERCISED", "NOT_TESTED"} else "FAIL"
             elif reported & {"BLOCKED", "NOT_RUN", "IMPLEMENTED_NOT_EXERCISED", "NOT_TESTED"}:

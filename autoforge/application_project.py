@@ -359,7 +359,7 @@ def main(argv: list[str] | None = None) -> int:
         else: result = status(args.output)
         print(json.dumps(result, ensure_ascii=False, sort_keys=True)); return 0
     except (ProjectRefused, applications.Refused, OSError, ValueError) as exc:
-        print(json.dumps({"status": "REFUSED", "reason": str(exc)}, ensure_ascii=False), file=sys.stderr); return 2
+        print(json.dumps({"status": "REFUSED", "reason": str(exc)}, ensure_ascii=False), file=__import__('sys').stderr); return 2
 
 
 if __name__ == "__main__":

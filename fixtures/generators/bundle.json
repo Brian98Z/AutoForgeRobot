@@ -1,0 +1,1 @@
+[{"path":"data/table.csv","media_type":"text/csv","source":"table.py","input":"table.json","validator":"table_validator.py"},{"path":"images/gradient.pgm","media_type":"image/x-portable-graymap","source":"gradient.py","input":"gradient.json","validator":"gradient_validator.py"}]

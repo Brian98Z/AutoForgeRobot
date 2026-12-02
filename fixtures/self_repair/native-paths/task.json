@@ -1,0 +1,4 @@
+{
+  "module": "paths.py",
+  "goal": "Fix platform selection in paths.py. Prefer the native extensionless executable on POSIX and .exe on Windows when both exist. Either spelling alone must work. When neither exists always return the .exe path: the diagnostic fallback is independent of search order, not simply the last item tried. Keep both public functions and directory layouts. Prefer the smallest clear implementation."
+}

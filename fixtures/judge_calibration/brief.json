@@ -1,0 +1,1 @@
+{"example":[2,-1,4],"goal":"Read a JSON array of signed integers representing daily stock changes. Emit the running total after EACH change in original order, as plain decimal UTF-8 text, one number per line with LF including the last. Empty input must emit zero bytes. No spaces, labels, BOM, CR, or extra newline."}

@@ -168,6 +168,12 @@ def main() -> int:
                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=10, check=False)
         require(proc.returncode == 0 and json.loads(proc.stdout)["status"] == "ACTIVE", "CLI status subprocess failed")
         checks.append("real process CLI status")
+        refused = subprocess.run([sys.executable, str(MODULES / 'application_project.py'), 'import',
+                                  str(root / 'absent'), '--mode', 'existing', '--goal', 'test'],
+                                 capture_output=True, timeout=10)
+        require(refused.returncode == 2 and json.loads(refused.stderr)['status'] == 'REFUSED',
+                'invalid existing-project import must return a structured refusal')
+        checks.append('real CLI structured refusal')
     print(json.dumps({"status": "PASS", "scope": "filesystem and process transaction behavior; no generated source executed", "checks": checks}, ensure_ascii=False, indent=2))
     return 0
 if __name__ == "__main__":

@@ -1,0 +1,16 @@
+{
+  "schema": 1, "entrypoint": "main.py",
+  "scenarios": [{"name": "linux-binary-selection", "requests": [
+    ["controller", [".exe", ""]], ["controller", []], ["controller", [""]], ["controller", [".exe"]],
+    ["julia", ["", ".exe"]], ["julia", []], ["julia", [".exe"]], ["julia", [""]]
+  ], "expected": [
+    "target/release/autoforge", "target/release/autoforge.exe", "target/release/autoforge", "target/release/autoforge.exe",
+    "runtime/julia-1.13.3/bin/julia", "runtime/julia-1.13.3/bin/julia.exe", "runtime/julia-1.13.3/bin/julia.exe", "runtime/julia-1.13.3/bin/julia"
+  ]}, {"name": "windows-policy-including-missing-exe-fallback", "requests": [
+    ["controller", [".exe", ""], "windows-policy"], ["controller", [], "windows-policy"], ["controller", [""], "windows-policy"], ["controller", [".exe"], "windows-policy"],
+    ["julia", ["", ".exe"], "windows-policy"], ["julia", [], "windows-policy"], ["julia", [".exe"], "windows-policy"], ["julia", [""], "windows-policy"]
+  ], "expected": [
+    "target/release/autoforge.exe", "target/release/autoforge.exe", "target/release/autoforge", "target/release/autoforge.exe",
+    "runtime/julia-1.13.3/bin/julia.exe", "runtime/julia-1.13.3/bin/julia.exe", "runtime/julia-1.13.3/bin/julia.exe", "runtime/julia-1.13.3/bin/julia"
+  ]}]
+}

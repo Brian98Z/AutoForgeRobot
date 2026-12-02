@@ -1,0 +1,191 @@
+[
+  {
+    "file": "assets/brand/beacon.svg",
+    "source": "bootstrap-runs/multiscene-code-v1/logo/accepted/beacon.svg",
+    "kind": "copy",
+    "source_sha256": "ebf2e1f21774f7ef8cb7350b10cf7e8b42e67c4545967b6f918c3afca829eecc",
+    "sha256": "ebf2e1f21774f7ef8cb7350b10cf7e8b42e67c4545967b6f918c3afca829eecc"
+  },
+  {
+    "file": "assets/brand/night.svg",
+    "source": "bootstrap-runs/multiscene-code-v1/logo/accepted/night.svg",
+    "kind": "copy",
+    "source_sha256": "43ddf7bb6d1f7d9d3879996e6f9a2553587bf38816f6f6bc196d40793bdd1c5b",
+    "sha256": "43ddf7bb6d1f7d9d3879996e6f9a2553587bf38816f6f6bc196d40793bdd1c5b"
+  },
+  {
+    "file": "assets/brand/generator.py",
+    "source": "bootstrap-runs/multiscene-code-v1/logo/accepted/generator.py",
+    "kind": "copy",
+    "source_sha256": "c29931870f906004b8dbcfd2e0b3d6edd48b8a1f50b34eee9c835cd84578c48e",
+    "sha256": "c29931870f906004b8dbcfd2e0b3d6edd48b8a1f50b34eee9c835cd84578c48e"
+  },
+  {
+    "file": "assets/brand/result.json",
+    "source": "bootstrap-runs/multiscene-code-v1/logo/report.json",
+    "kind": "excerpt",
+    "source_sha256": "e0862c7b1ff709bf959b21a9aea838150aaf627026c22323fb61558bfead6caa",
+    "sha256": "78b0426fda0dbddbfbb9f9dd3a748127a41aa423dfab0ac0230d1508a27576d9"
+  },
+  {
+    "file": "assets/mesh/stand.obj",
+    "source": "bootstrap-runs/multiscene-code-v1/wedge-diagnostic/accepted/stand.obj",
+    "kind": "copy",
+    "source_sha256": "96e5d2cb8dc3fb66a617c83f592e55b08facec4066906dc7a2476a87dd53c391",
+    "sha256": "96e5d2cb8dc3fb66a617c83f592e55b08facec4066906dc7a2476a87dd53c391"
+  },
+  {
+    "file": "assets/mesh/mini.obj",
+    "source": "bootstrap-runs/multiscene-code-v1/wedge-diagnostic/accepted/mini.obj",
+    "kind": "copy",
+    "source_sha256": "da3080cdb2ee916993164c182a2e561007a749835181046fb68917cd8b2ad47f",
+    "sha256": "da3080cdb2ee916993164c182a2e561007a749835181046fb68917cd8b2ad47f"
+  },
+  {
+    "file": "assets/mesh/generator.py",
+    "source": "bootstrap-runs/multiscene-code-v1/wedge-diagnostic/accepted/generator.py",
+    "kind": "copy",
+    "source_sha256": "d764c6109e8aa5f7ea7069ab9e8aad3eb33848ed157af8b7746269b914356712",
+    "sha256": "d764c6109e8aa5f7ea7069ab9e8aad3eb33848ed157af8b7746269b914356712"
+  },
+  {
+    "file": "assets/mesh/result.json",
+    "source": "bootstrap-runs/multiscene-code-v1/wedge-diagnostic/report.json",
+    "kind": "excerpt",
+    "source_sha256": "565a09ae5b526beea08d2a07d050b2dfc54315dc225155c88df57d212aebb224",
+    "sha256": "4a5398f997276a3e8649b81733e5d52959ecc0f02a84092a6ee11b4599f9e37a"
+  },
+  {
+    "file": "assets/cue/show.json",
+    "source": "bootstrap-runs/multiscene-code-v1/cue/accepted/show.json",
+    "kind": "copy",
+    "source_sha256": "222b14cbcc0ec0575f588e20674375e172316c486020f95f087a46b58ebe0b9c",
+    "sha256": "222b14cbcc0ec0575f588e20674375e172316c486020f95f087a46b58ebe0b9c"
+  },
+  {
+    "file": "assets/cue/invalid.json",
+    "source": "bootstrap-runs/multiscene-code-v1/cue/accepted/invalid.json",
+    "kind": "copy",
+    "source_sha256": "6edbecfbb09c5df29b150069bf42f69d979fd1c7a65e948994ef612e0614f390",
+    "sha256": "6edbecfbb09c5df29b150069bf42f69d979fd1c7a65e948994ef612e0614f390"
+  },
+  {
+    "file": "assets/cue/generator.py",
+    "source": "bootstrap-runs/multiscene-code-v1/cue/accepted/generator.py",
+    "kind": "copy",
+    "source_sha256": "f5c14b43cd11865a74b7a7db3c683a1653b1adb44d892313e8d5890e0377b887",
+    "sha256": "f5c14b43cd11865a74b7a7db3c683a1653b1adb44d892313e8d5890e0377b887"
+  },
+  {
+    "file": "assets/cue/result.json",
+    "source": "bootstrap-runs/multiscene-code-v1/cue/report.json",
+    "kind": "excerpt",
+    "source_sha256": "d149de688acb620c44b151afeddcb8a0453822b11940c674fec3819257eb4199",
+    "sha256": "cf959f0a447177e277d8ac3e307c4e902298f21157a4d2d10344396f22a9349e"
+  },
+  {
+    "file": "assets/recovery/result.json",
+    "source": "bootstrap-runs/container-recovery-live-80f0332a581343e6867102e402d76688/verification.json",
+    "kind": "excerpt",
+    "source_sha256": "4698b142684545de382fc92017073f9cbef29cf9ce1ab33cb6bd4dad342e0064",
+    "sha256": "06a6fce52235ef7ca3354707deb902e4dafe3d561ce5374232ba2764e72f1ced"
+  },
+  {
+    "file": "judge/index.html",
+    "source": "examples/shape-judge-showcase/index.html",
+    "kind": "copy",
+    "source_sha256": "4ea292136e18b09f0bd32f0347267bf166d595a8c2cff01be27403e04253fcc4",
+    "sha256": "4ea292136e18b09f0bd32f0347267bf166d595a8c2cff01be27403e04253fcc4"
+  },
+  {
+    "file": "judge/evidence/independent-replay.json",
+    "source": "examples/shape-judge-showcase/evidence/independent-replay.json",
+    "kind": "copy",
+    "source_sha256": "f35ca058a97d78cdcc5b5218686be7bbab33ce1fbe0539c3269d04b30cf67772",
+    "sha256": "f35ca058a97d78cdcc5b5218686be7bbab33ce1fbe0539c3269d04b30cf67772"
+  },
+  {
+    "file": "judge/evidence/logo-report.json",
+    "source": "examples/shape-judge-showcase/evidence/logo-report.json",
+    "kind": "copy",
+    "source_sha256": "02fa8be6cc0dabbf16cb6ec81d826e246e1cd86a1a7f95fed86929cb238c9ac7",
+    "sha256": "02fa8be6cc0dabbf16cb6ec81d826e246e1cd86a1a7f95fed86929cb238c9ac7"
+  },
+  {
+    "file": "judge/evidence/logo-trace.json",
+    "source": "examples/shape-judge-showcase/evidence/logo-trace.json",
+    "kind": "copy",
+    "source_sha256": "8d17c9b3dcd698bbda0732fbebdf1f7cc07a9ac408f3b8ef00b8811f83fcc682",
+    "sha256": "8d17c9b3dcd698bbda0732fbebdf1f7cc07a9ac408f3b8ef00b8811f83fcc682"
+  },
+  {
+    "file": "judge/evidence/sample-0.svg",
+    "source": "examples/shape-judge-showcase/evidence/sample-0.svg",
+    "kind": "copy",
+    "source_sha256": "5a768743960da39da421cc3f3153763d4382c825c8aa113a40d00c46bd64fd76",
+    "sha256": "5a768743960da39da421cc3f3153763d4382c825c8aa113a40d00c46bd64fd76"
+  },
+  {
+    "file": "judge/evidence/sample-1.svg",
+    "source": "examples/shape-judge-showcase/evidence/sample-1.svg",
+    "kind": "copy",
+    "source_sha256": "25175ddc914fe40a33f5fb415d396c42e01dc0744dbf142d5e7440e86f585686",
+    "sha256": "25175ddc914fe40a33f5fb415d396c42e01dc0744dbf142d5e7440e86f585686"
+  },
+  {
+    "file": "judge/evidence/sample-2.svg",
+    "source": "examples/shape-judge-showcase/evidence/sample-2.svg",
+    "kind": "copy",
+    "source_sha256": "04f1ef73b4d639d56ec474aa6ff579461522b81dc287168ffbfd8d0b86d66ea4",
+    "sha256": "04f1ef73b4d639d56ec474aa6ff579461522b81dc287168ffbfd8d0b86d66ea4"
+  },
+  {
+    "file": "judge/evidence/wedge-report.json",
+    "source": "examples/shape-judge-showcase/evidence/wedge-report.json",
+    "kind": "copy",
+    "source_sha256": "34ea1ab093e5b7840ea9becd154f3e00a61223a8c00e72e68641ff96425cf6d7",
+    "sha256": "34ea1ab093e5b7840ea9becd154f3e00a61223a8c00e72e68641ff96425cf6d7"
+  },
+  {
+    "file": "judge/evidence/wedge-trace.json",
+    "source": "examples/shape-judge-showcase/evidence/wedge-trace.json",
+    "kind": "copy",
+    "source_sha256": "e0ff4be5a4b9402e2c5d5ff11576aa9bb8fee0e3345894613bd85e6a92335877",
+    "sha256": "e0ff4be5a4b9402e2c5d5ff11576aa9bb8fee0e3345894613bd85e6a92335877"
+  },
+  {
+    "file": "assets/returns/legacy.py",
+    "source": "fixtures/returns_workflow/legacy/main.py",
+    "kind": "copy",
+    "source_sha256": "ca7c6be78eaebdf96332209b760ccd9971303e04453dd6e2da0abf2a92c151a9",
+    "sha256": "ca7c6be78eaebdf96332209b760ccd9971303e04453dd6e2da0abf2a92c151a9"
+  },
+  {
+    "file": "assets/returns/acceptance.json",
+    "source": "fixtures/returns_workflow/acceptance.json",
+    "kind": "copy",
+    "source_sha256": "47e00909c33217261b9df6d09328ce13fa00db5ad7afcebc7aa7a4d9525fb097",
+    "sha256": "47e00909c33217261b9df6d09328ce13fa00db5ad7afcebc7aa7a4d9525fb097"
+  },
+  {
+    "file": "assets/returns/regression.json",
+    "source": "fixtures/returns_workflow/regression.json",
+    "kind": "copy",
+    "source_sha256": "10735a434be0efa19f59fee127d6c8cd642937335f2edaceff6a73db76acf275",
+    "sha256": "10735a434be0efa19f59fee127d6c8cd642937335f2edaceff6a73db76acf275"
+  },
+  {
+    "file": "assets/returns/main.py",
+    "source": "bootstrap-runs/returns-upgrade-v1/package/candidate/main.py",
+    "kind": "copy",
+    "source_sha256": "b34706b0324e3b5d89323e72a1a97ec86ba61eaba6e37db235a7b0b8704f3800",
+    "sha256": "b34706b0324e3b5d89323e72a1a97ec86ba61eaba6e37db235a7b0b8704f3800"
+  },
+  {
+    "file": "assets/returns/result.json",
+    "source": "bootstrap-runs/returns-upgrade-v1/report.json",
+    "kind": "excerpt",
+    "source_sha256": "33109ad9a78c37f669591811f076a0dd693f82fa6c59b52386f5578e7469b7f3",
+    "sha256": "aaf11212f6ee83e321e053ab147354f575363345171c2a85e85f14c6571bdd74"
+  }
+]

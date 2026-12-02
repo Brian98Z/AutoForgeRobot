@@ -1,0 +1,32 @@
+{
+  "status": "DELIVERED",
+  "model_calls": 1,
+  "contract_order": [
+    "legacy",
+    "returns workflow"
+  ],
+  "before": [
+    {
+      "build_pass": true,
+      "candidate_sha256": "89669520e758266421fe874a6f631ccbc272875b23e5e4e6981ce428aa278fcc",
+      "test_pass": true
+    },
+    {
+      "build_pass": false,
+      "candidate_sha256": "89669520e758266421fe874a6f631ccbc272875b23e5e4e6981ce428aa278fcc",
+      "test_pass": false
+    }
+  ],
+  "after": [
+    {
+      "build_pass": true,
+      "candidate_sha256": "f95389bb689fbfae58153b3175e94cb4346a1cc95e53c10c1a841e460399c436",
+      "test_pass": true
+    },
+    {
+      "build_pass": true,
+      "candidate_sha256": "f95389bb689fbfae58153b3175e94cb4346a1cc95e53c10c1a841e460399c436",
+      "test_pass": true
+    }
+  ]
+}

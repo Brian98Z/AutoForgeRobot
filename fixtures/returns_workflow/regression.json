@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "entrypoint": "main.py",
+  "scenarios": [
+    {
+      "name": "legacy-register-and-query",
+      "requests": [
+        {
+          "ticket": "RET-1",
+          "op": "register",
+          "issue": "broken seal"
+        },
+        {
+          "ticket": "RET-1",
+          "op": "register",
+          "issue": "broken seal"
+        },
+        {
+          "ticket": "RET-1",
+          "op": "get"
+        }
+      ],
+      "expected": [
+        {
+          "ticket": "RET-1",
+          "issue": "broken seal",
+          "status": "registered"
+        },
+        {
+          "error": "duplicate"
+        },
+        {
+          "ticket": "RET-1",
+          "issue": "broken seal",
+          "status": "registered"
+        }
+      ]
+    },
+    {
+      "name": "missing",
+      "requests": [
+        {
+          "ticket": "RET-X",
+          "op": "get"
+        }
+      ],
+      "expected": [
+        {
+          "error": "not_found"
+        }
+      ]
+    }
+  ]
+}

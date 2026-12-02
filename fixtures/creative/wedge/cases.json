@@ -1,0 +1,1 @@
+[{"name":"stand.obj","criterion":"Closed six-vertex wedge with outward winding and positive analytic volume","input":{"w":42,"d":25,"h":18}},{"name":"mini.obj","criterion":"Parameter rebuild at non-integral dimensions","input":{"w":13.5,"d":7,"h":8.25}}]

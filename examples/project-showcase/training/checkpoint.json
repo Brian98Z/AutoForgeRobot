@@ -1,0 +1,14 @@
+{
+  "base_files": {
+    "config.json": "eadff796b79b82cefa0537004668d70a1dd099fd4986b91ef88398ed91b26311",
+    "model-00001-of-00002.safetensors": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+    "model-00002-of-00002.safetensors": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+    "model.safetensors.index.json": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+    "tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+    "tokenizer_config.json": "9ddd255c19fe319c8d4e891163540382e9fbda99f394674f2a929efc47d57458"
+  },
+  "adapter_files": {
+    "adapter_model.safetensors": "5f0c8c3e5347cfb2bb899259ce048e65866a820b802b04420ce5e3a0ed3ba933",
+    "adapter_config.json": "c050b2959e90817cc7e1dde01df103c5279bf34c3a4cb135d443f8ee16e1a43f"
+  }
+}
